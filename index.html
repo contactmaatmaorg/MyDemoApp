@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAATMA Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div id="app-container">
+        <!-- Calques de fond stricts -->
+        <img src="MAATMAtmLogo.jpg" id="start-logo">
+        <img src="1776868571757.png" id="bg-image" style="display:none;">
+
+        <!-- Hub Central -->
+        <div id="central-hub" style="display:none;">
+            
+            <!-- Calque 1 : Interface (Boutons et Textes) -->
+            <div id="ui-layer">
+                <div id="zone-haut" class="hub-zone"></div>
+                <div id="zone-centre" class="hub-zone"></div>
+                <div id="zone-bas" class="hub-zone"></div>
+            </div>
+
+            <!-- Calque 2 : Graphique isolé -->
+            <div id="chart-wrapper" style="display:none;">
+                <canvas id="radarChart"></canvas>
+            </div>
+            
+            <!-- Phylactère d'information décalé -->
+            <div id="phylactere" style="display:none;">
+                Cartographie de l'homéostasie subjective. Visualisation des écarts entre les piliers de régulation.
+            </div>
+        </div>
+
+        <!-- Sphères de diagnostic -->
+        <div class="sphere" id="sphere-nord" data-color="bleu" style="display:none;"></div>
+        <div class="sphere" id="sphere-est" data-color="jaune" style="display:none;"></div>
+        <div class="sphere" id="sphere-sud" data-color="rouge" style="display:none;"></div>
+        <div class="sphere" id="sphere-ouest" data-color="vert" style="display:none;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
